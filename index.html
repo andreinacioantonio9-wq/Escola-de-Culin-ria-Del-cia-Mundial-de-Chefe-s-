@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Delícia Mundial de Chefs</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #fff8ed;
+  margin: 0;
+  color: #333;
+}
+header {
+  background: #762b16;
+  color: white;
+  text-align: center;
+  padding: 28px 12px;
+}
+header h1 { font-size: 25px; }
+header p { color: #ffe0a6; }
+.container {
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 20px;
+}
+.card {
+  background: white;
+  padding: 22px;
+  border-radius: 14px;
+  box-shadow: 0 2px 12px #ddd;
+}
+input, select {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 13px;
+  margin: 8px 0 17px;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+  font-size: 16px;
+}
+label { font-weight: bold; }
+button {
+  background: #16833c;
+  color: white;
+  border: 0;
+  padding: 15px;
+  width: 100%;
+  border-radius: 8px;
+  font-size: 17px;
+  font-weight: bold;
+}
+.info {
+  background: #fff0d4;
+  padding: 12px;
+  border-radius: 8px;
+  margin: 15px 0;
+}
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #666;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>ESCOLA DE CULINÁRIA<br>
+DELÍCIA MUNDIAL DE CHEFS</h1>
+<p>Formação profissional e realização de sonhos!</p>
+</header>
+
+<div class="container">
+<div class="card">
+<h2>Ficha de Pré-inscrição</h2>
+
+<div class="info">
+<strong>Cursos disponíveis:</strong><br>
+Salgados | Culinária | Confeitaria | Sobremesas
+<br><br>
+<strong>Inscrição:</strong> 300 MT<br>
+<strong>Taxa única:</strong> 3.000 MT
+</div>
+
+<form id="cadastro">
+
+<label>Nome completo do aluno</label>
+<input id="nome" required placeholder="Nome completo">
+
+<label>Número de telefone do aluno</label>
+<input id="telefone" required type="tel" placeholder="Número de telefone">
+
+<label>Contacto do encarregado</label>
+<input id="encarregado" required type="tel" placeholder="Contacto do encarregado">
+
+<label>Escolha o curso</label>
+<select id="curso" required>
+<option value="">Selecione o curso</option>
+<option>Salgados</option>
+<option>Culinária</option>
+<option>Confeitaria</option>
+<option>Sobremesas</option>
+</select>
+
+<label>Nome do promotor</label>
+<select id="promotor" required>
+<option value="">Selecione o responsável</option>
+<option>André Inácio</option>
+<option>Amina Taibo</option>
+<option>Juliana Alberto</option>
+<option>Sidálio Carlitos</option>
+<option>Agira</option>
+<option>Secretaria</option>
+</select>
+
+<div class="info">
+<strong>Localização:</strong><br>
+Nampaco, perto da Escola Secundária de Nampaco, cruzamento da ponte de Amurane.
+</div>
+
+<button type="submit">ENVIAR PRÉ-INSCRIÇÃO</button>
+</form>
+</div>
+</div>
+
+<footer>
+Escola de Culinária Delícia Mundial de Chefs<br>
+WhatsApp: +258 872 953 707
+</footer>
+
+<script>
+document.getElementById("cadastro").addEventListener("submit", function(e) {
+e.preventDefault();
+
+const nome = document.getElementById("nome").value;
+const telefone = document.getElementById("telefone").value;
+const encarregado = document.getElementById("encarregado").value;
+const curso = document.getElementById("curso").value;
+const promotor = document.getElementById("promotor").value;
+
+const mensagem =
+"PRÉ-INSCRIÇÃO - ESCOLA DELÍCIA MUNDIAL DE CHEFS\n\n" +
+"Nome: " + nome + "\n" +
+"Telefone: " + telefone + "\n" +
+"Encarregado: " + encarregado + "\n" +
+"Curso: " + curso + "\n" +
+"Promotor: " + promotor + "\n" +
+"Inscrição: 300 MT\n" +
+"Taxa única: 3.000 MT";
+
+const url = "https://wa.me/258872953707?text=" +
+encodeURIComponent(mensagem);
+
+window.location.href = url;
+});
+</script>
+
+</body>
+</html>
+  
